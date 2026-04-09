@@ -1,0 +1,82 @@
+[
+    {
+        "id": "c001",
+        "name": "Priya Sharma",
+        "email": "priya.sharma@email.com",
+        "experience_years": 5,
+        "skills": "Python,Machine Learning,TensorFlow,Scikit-learn,SQL,Data Analysis",
+        "resume_text": "Experienced ML Engineer with 5 years building production machine learning pipelines. Proficient in Python, TensorFlow, Scikit-learn, and SQL. Led data science team at a fintech startup delivering fraud detection models with 95% accuracy. Strong background in data analysis, feature engineering, and model deployment on AWS."
+    },
+    {
+        "id": "c002",
+        "name": "Arjun Mehta",
+        "email": "arjun.mehta@email.com",
+        "experience_years": 7,
+        "skills": "Java,Spring Boot,Microservices,Kubernetes,Docker,PostgreSQL,REST APIs",
+        "resume_text": "Senior Backend Engineer with 7 years of experience designing scalable microservices using Java and Spring Boot. Extensive expertise in Kubernetes, Docker container orchestration, and PostgreSQL database design. Built high-throughput REST APIs serving 10M+ daily active users at a leading e-commerce platform."
+    },
+    {
+        "id": "c003",
+        "name": "Emily Chen",
+        "email": "emily.chen@email.com",
+        "experience_years": 4,
+        "skills": "React,TypeScript,Node.js,GraphQL,CSS,Figma,Agile",
+        "resume_text": "Full-Stack Developer specializing in React and TypeScript with 4 years of experience. Built multiple high-performance web applications using Node.js backends and GraphQL APIs. Skilled in UI/UX collaboration using Figma, and comfortable in Agile environments. Passionate about accessible, pixel-perfect interfaces."
+    },
+    {
+        "id": "c004",
+        "name": "David Okafor",
+        "email": "david.okafor@email.com",
+        "experience_years": 9,
+        "skills": "AWS,Terraform,CI/CD,Python,Ansible,Linux,Security,DevOps",
+        "resume_text": "Cloud & DevOps Architect with 9 years of experience building and managing AWS infrastructure. Expert in Terraform for infrastructure-as-code, CI/CD pipelines, and automation with Ansible and Python. Strong security background with experience implementing SOC2 compliance. Reduced deployment times by 80% at a SaaS company."
+    },
+    {
+        "id": "c005",
+        "name": "Fatima Al-Hassan",
+        "email": "fatima.alhassan@email.com",
+        "experience_years": 3,
+        "skills": "Python,NLP,Hugging Face,LangChain,Transformers,FastAPI,RAG",
+        "resume_text": "NLP and LLM Engineer with 3 years focused on building conversational AI systems. Expert in Hugging Face Transformers, LangChain, and Retrieval-Augmented Generation (RAG) pipelines. Developed a production chatbot using FastAPI that handles 50K daily queries. Published two research papers on efficient fine-tuning techniques."
+    },
+    {
+        "id": "c006",
+        "name": "Carlos Rivera",
+        "email": "carlos.rivera@email.com",
+        "experience_years": 6,
+        "skills": "Data Engineering,Apache Spark,Kafka,Airflow,Python,BigQuery,Snowflake,ETL",
+        "resume_text": "Data Engineer with 6 years building large-scale data pipelines. Proficient in Apache Spark, Kafka streaming, and Airflow orchestration. Designed and maintained ETL pipelines processing 500GB daily using BigQuery and Snowflake. Strong Python skills and experience collaborating with data science teams to productionize ML models."
+    },
+    {
+        "id": "c007",
+        "name": "Aisha Patel",
+        "email": "aisha.patel@email.com",
+        "experience_years": 8,
+        "skills": "Product Management,Agile,Scrum,Roadmapping,Stakeholder Management,Data Analysis,SQL,JIRA",
+        "resume_text": "Product Manager with 8 years leading cross-functional teams to build B2B SaaS products. Expert in Agile/Scrum methodologies, product roadmapping, and stakeholder management. Data-driven decision maker with strong SQL and analytics skills. Launched 3 enterprise products from zero to $5M ARR. Experienced with JIRA and Confluence."
+    },
+    {
+        "id": "c008",
+        "name": "Lucas Müller",
+        "email": "lucas.muller@email.com",
+        "experience_years": 5,
+        "skills": "Cybersecurity,Penetration Testing,SIEM,Python,Network Security,OWASP,Cloud Security",
+        "resume_text": "Cybersecurity Engineer with 5 years specializing in penetration testing and threat detection. Certified Ethical Hacker (CEH) with hands-on experience in SIEM platforms, network security audits, and OWASP vulnerability assessments. Built Python automation tools for continuous security scanning. Secured fintech infrastructure against 200+ identified vulnerabilities."
+    },
+    {
+        "id": "c009",
+        "name": "Neha Gupta",
+        "email": "neha.gupta@email.com",
+        "experience_years": 4,
+        "skills": "iOS,Swift,SwiftUI,Xcode,Core Data,REST APIs,Agile,Firebase",
+        "resume_text": "iOS Developer with 4 years delivering polished consumer mobile apps. Proficient in Swift and SwiftUI, with deep experience in Core Data for local persistence and REST API integration. Published 5 apps on the App Store with combined 200K+ downloads. Familiar with Firebase for analytics and push notifications. Works efficiently in Agile sprints."
+    },
+    {
+        "id": "c010",
+        "name": "James Thornton",
+        "email": "james.thornton@email.com",
+        "experience_years": 10,
+        "skills": "Machine Learning,Python,Deep Learning,PyTorch,Computer Vision,MLOps,Kubernetes,Research",
+        "resume_text": "Principal ML Scientist with 10 years bridging research and production AI systems. Expert in PyTorch, computer vision, and deep learning architectures. Led MLOps transformation at a healthcare AI company, cutting model deployment time from 2 weeks to 2 hours using Kubernetes-based pipelines. PhD in Computer Science. 15+ peer-reviewed publications."
+    }
+]
