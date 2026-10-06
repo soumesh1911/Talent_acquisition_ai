@@ -292,12 +292,6 @@ curl -X POST http://localhost:8000/run-pipeline \
 - HuggingFace free tier has monthly credit limits — consider Mistral or Groq API as alternatives
 - Social media sourcing (LinkedIn/Indeed) is currently **simulated** with realistic mock data
 
----
-
-## 👨‍💻 Author
-
-**Mukesh** — College Project  
-GitHub: [@mukesh123-hub](https://github.com/mukesh123-hub)
 
 ---
 
